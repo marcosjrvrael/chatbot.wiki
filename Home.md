@@ -17,13 +17,13 @@ e ver o que acontece.
 
 https://api.telegram.org/bot<seutoken>/getme
 Retorna as informações do seu robo
-{"ok":true,"result":{"id":<id do robo>,"is_bot":true,"first_name":"Nome","username":"Usuario"}}
+{"ok":true,"result":{"id":"<id do robo>","is_bot":true,"first_name":"Nome","username":"Usuario"}}
 
 https://api.telegram.org/bot<seutoken>/getupdates
 {"ok":true,"result":[]}
 Retorna as mensagens recebida pelo seu robo.
 
-https://api.telegram.org/bot<seutoken>/sendMessage?text=Resposta do Robo&chat_id=<id da conversa>
+https://api.telegram.org/bot<seutoken>/sendMessage?text=Resposta do Robo&chat_id="<id da conversa>"
 Passa as resposta do robo para o usuario.
 
 ## Recomendações
