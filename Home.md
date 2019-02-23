@@ -15,15 +15,15 @@ Na classe chatbot tem uma variavel TOKEN e uma variavel URL (essa url é da API)
 Preencha a variavel token com o seu token rode o programa e pode começar a conversar com ele
 e ver o que acontece.
 
-https://api.telegram.org/bot<seutoken>/getme
+https://api.telegram.org/botbotSeutokengetme
 Retorna as informações do seu robo
-{"ok":true,"result":{"id":"<id do robo>","is_bot":true,"first_name":"Nome","username":"Usuario"}}
+{"ok":true,"result":{"id":id_robo,"is_bot":true,"first_name":"Nome","username":"Usuario"}}
 
-https://api.telegram.org/bot<seutoken>/getupdates
+https://api.telegram.org/botSeutoken/getupdates
 {"ok":true,"result":[]}
 Retorna as mensagens recebida pelo seu robo.
 
-https://api.telegram.org/bot<seutoken>/sendMessage?text=Resposta do Robo&chat_id="<id da conversa>"
+https://api.telegram.org/botSeutoken/sendMessage?text=Resposta&chat_id=id_conversa
 Passa as resposta do robo para o usuario.
 
 ## Recomendações
